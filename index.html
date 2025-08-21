@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logo with Navigation</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Navigation Bar */
+    .navbar {
+      display: flex;
+
+      align-items: center;
+      /* Vertically center */
+      background-color: white;
+      padding: 25px 20px;
+    }
+
+    /* Logo */
+    .logo {
+      color: yellow;
+      font-size: 35px;
+      font-weight: bold;
+      margin-left: auto;
+
+    }
+
+    .shortlogo {
+      color: black;
+      font-size: 30px;
+      font-weight: bold;
+    }
+
+    /* Links */
+    .nav-links {
+
+      display: flex;
+      gap: 20px;
+      /* Space between links */
+      margin-left: 10px;
+      margin-top: auto;
+      margin-right: auto;
+      margin-bottom: auto;
+      font-weight: bold;
+
+
+    }
+
+    .nav-links li {
+      display: inline;
+    }
+
+    .nav-links a {
+      color: black;
+      text-decoration: none;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #ff9800;
+      /* Hover effect */
+    }
+
+    .bannerbtn {
+      display: flex;
+      align-items: end;
+      justify-content: end;
+      margin-left: 9%;
+      margin-right: auto;
+      margin-top: auto;
+      margin-bottom: auto;
+      background-origin: padding-box;
+      box-decoration-break: clone;
+      border-width: 15px;
+
+
+    }
+
+    .bannerbtn input[type="text"] {
+      padding: 5%;
+      border: 1px solid whitesmoke;
+      border-radius: 10px;
+
+      margin-right: 10px;
+      width: 200px;
+
+    }
+
+    .bannerbtn button {
+      padding: 5%;
+      background-color: orange;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      color: white;
+
+    }
+
+    .background-box {
+      width: 1300px;
+      /* Width fix ki */
+      max-height: 500px;
+      /* Height fix ki */
+
+
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      position: relative;
+      color: white;
+      /* Text color white */
+      padding: 20px;
+      font-size: 24px;
+      font-weight: bold;
+      text-shadow: 1px 1px 2px black;
+
+    }
+
+    .text-over-image {
+      position: absolute;
+      top: 40%;
+      left: 40%;
+      transform: translate(-40%, -30%);
+      /* Center me text */
+      text-align: center;
+      color: black;
+      font-size: 24%;
+      font-weight: bold;
+      text-shadow: 1px 1px 2px black;
+
+
+
+
+    }
+
+    h2 {
+      color: orange;
+      font-size: 30px;
+      font-weight: bold;
+      text-align: center;
+
+
+    }
+
+    h1 {
+      color: black;
+      font-size: 50px;
+      font-weight: bold;
+      text-align: center;
+
+    }
+
+    p {
+      color: black;
+      font-size: 20px;
+      font-weight: normal;
+      margin: 20px 0;
+      max-width: 600px;
+      line-height: 1.5;
+      text-align: center;
+
+
+    }
+
+    .button {
+
+      color: white;
+
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 18px;
+      font-weight: bold;
+      text-align: center;
+
+
+    }
+
+    .book-btn {
+      background: #ff9900;
+      color: #fff;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 5px;
+      font-size: 18px;
+      cursor: pointer;
+      margin-top: 15px;
+      /* paragraph se thoda neeche */
+    }
+
+    .book-btn:hover {
+      opacity: .9;
+    }
+
+
+
+    .container {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: flex;
+
+    }
+
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 40px auto;
+
+      display: flex;
+      gap: 30px;
+      padding: 20px;
+
+
+    }
+
+    .container img {
+      max-width: 50%;
+
+      height: auto;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+
+    .form-area {
+      width: 50%;
+    }
+
+    .form-area h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    .form-area input,
+    .form-area textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+
+    .form-area button {
+      width: 100%;
+      padding: 12px;
+      background: #ff9900;
+      color: #fff;
+      border: none;
+      font-size: 18px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    /* mobile responsive  */
+    @media(max-width:768px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .container img,
+      .form-area {
+        width: 100%;
+      }
+    }
+
+    .heading h1 {
+      text-align: center;
+      margin: 20px 0;
+      color: orange;
+
+
+    }
+
+    .abc {
+
+      font-size: 50px;
+      text-align: center;
+      padding-top: 5%;
+      font-weight: bold;
+
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    section {
+      height: 100vh;
+      padding: 80px 20px;
+
+    }
+
+    #home {
+      background: lightblue;
+    }
+
+    #about {
+      background: lightgreen;
+    }
+
+    #contact {
+      background: lightcoral;
+    }
+
+    #package,
+    h1 {
+      padding-top: 5%;
+
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    /* h2 {
+      font-size: 30px;
+      font-weight: bold;
+      margin: 20px 0;
+    }
+    h2 span {
+      color: orange;
+    } */
+    .container {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: white;
+      border-radius: 8px;
+      width: 400px;
+      box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+
+      transition: 0.3s;
+
+    }
+
+    .card img {
+      width: 500px;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-body {
+      padding: 15px;
+      text-align: left;
+      font-weight: bold;
+    }
+
+    .card-body h3 {
+      margin: 0;
+    }
+
+    .stars {
+      color: orange;
+      font-size: 18px;
+    }
+
+    .price {
+      font-weight: bold;
+      margin: 10px 0;
+    }
+
+    .cardbtn {
+      background-color: orange;
+      color: white;
+      padding: 8px 15px;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+      font-weight: bold;
+      font-size: 100px;
+    }
+
+    .btn:hover {
+      background: darkorange;
+      text-align: center;
+      color: #ff9800;
+    }
+
+
+
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 32px;
+      margin: 20px 0;
+    }
+
+    h2 span {
+      color: orange;
+    }
+
+    h1 {
+      color: black;
+    }
+
+    .book-section {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 30px;
+      padding: 40px 20px;
+      flex-wrap: wrap;
+      /* responsive ke liye */
+    }
+
+    .book-image {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .book-image img {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    .booking-form {
+      flex: 1;
+      min-width: 300px;
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .booking-form input,
+    .booking-form textarea {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 14px;
+      width: 100%;
+    }
+
+    .booking-form textarea {
+      resize: none;
+      height: 100px;
+    }
+
+    .booking-form button {
+      background: orange;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 5px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .booking-form button:hover {
+      background: darkorange;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .btn {
+      color: white;
+      background-color: #ff9800;
+      text-align: center;
+
+
+    }
+
+
+
+
+    .icon-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      /* hamesha 3 columns */
+      gap: 50px;
+      /* cards ke beech gap */
+
+      max-width: 10000%;
+      /* optional, container ki max width */
+      margin-top: 10%;
+      /* center align */
+      height: 50%;
+      text-align: center;
+      margin-left: 7%;
+      flex-wrap: wrap;
+
+
+
+
+    }
+
+    .icon-card {
+      background: #fff;
+      padding: 20px;
+      text-align: center;
+      border-radius: 8px;
+      box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+
+    }
+
+    .gallery-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      /* hamesha 3 columns */
+      gap: 50px;
+      /* cards ke beech gap */
+
+      max-width: 10000%;
+      /* optional, container ki max width */
+      margin-top: 10%;
+      /* center align */
+      height: 100%;
+      text-align: center;
+      margin-left: 7%;
+      flex-wrap: wrap;
+      width: 100px;
+      height: 100px;
+
+
+
+
+    }
+
+    .galleryimage {
+      background: #fff;
+      padding: 20px;
+      text-align: center;
+      border-radius: 8px;
+      box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+      margin-top: 10;
+      width: 0px;
+      height: 1px;
+    }
+
+    .image-container {
+      display: flex;
+      /* side by side */
+      justify-content: center;
+      gap: 15px;
+      margin-top: 100px;
+      /* upar ke content se gap */
+    }
+
+    .image-container img {
+      width: 30%;
+      /* 3 images ek line me */
+      height: 60%;
+      border-radius: 10%;
+      /* optional */
+
+
+
+
+    }
+
+    .image-heading {
+      font-size: 50px;
+      font-weight: bold;
+      color: black;
+      margin-top: 200px;
+    }
+
+
+
+    .about {
+      display: flex;
+      align-items: center;
+      /* vertically center */
+      justify-content: space-between;
+      gap: 30px;
+      max-width: 1200px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    .about-image img {
+      width: 100%;
+      max-width: 500px;
+      /* image ki max size */
+      border-radius: 10px;
+    }
+
+    .about-text {
+      flex: 1;
+      /* text full space le */
+    }
+
+    .about-text h2 {
+      font-size: 28px;
+      margin-bottom: 15px;
+    }
+
+    .about-text p {
+      font-size: 18px;
+      line-height: 1.6;
+      color: #444;
+    }
+
+
+    @media (max-width: 768px) {
+      .about {
+        flex-direction: column;
+        /* image upar, text neeche */
+        text-align: center;
+      }
+
+      .about-image img {
+        max-width: 100%;
+      }
+    }
+
+
+
+    /* .about-travel{
+    text-align: center;
+  margin-top: 1000px;
+  }
+.about-travel h1{
+  font-size: 100px;
+  margin-top:100% ;
+  text-align:center;
+   */
+    
+
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    h1 {
+      font-size: 50px;
+      margin: 20px 0 10px 0;
+      /* sirf thoda gap */
+    }
+
+    p {
+      font-size: 16px;
+      max-width: 600px;
+      margin: 0 auto 20px auto;
+    }
+
+    /* Social icons */
+    .social-icons {
+      margin: 15px 0;
+    }
+
+    .social-icons a {
+      display: inline-block;
+      margin: 0 8px;
+      font-size: 22px;
+      text-decoration: none;
+      background: #2c3e50;
+      color: white;
+      padding: 10px;
+      border-radius: 50%;
+      transition: 0.3s;
+    }
+
+    .social-icons a:hover {
+      background: #f39c12;
+    }
+
+    footer {
+      font-size: 14px;
+      color: #555;
+      margin-top: 10px;
+      padding: 15px;
+    }
+
+    footer a {
+      color: #2980b9;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+  <!-- Font Awesome link -->
+  <script src="https://kit.fontawesome.com/yourcode.js" crossorigin="anonymous"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  </style>
+</head>
+
+<body>
+
+  <div class="navbar">
+    <!-- Left side Logo -->
+    <div class="logo">T</div>
+    <div class="shortlogo">ravel</div>
+
+    <!-- Right side Links -->
+    <ul class="nav-links">
+      <li><a href="#book">Book</a></li>
+      <li><a href="#package">Package</a></li>
+      <li><a href="#service">Service</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#about us">About us</a></li>
+    </ul>
+
+
+    <div class="bannerbtn">
+      <input type="text" placeholder="Search...">
+      <button>Search</button>
+    </div>
+
+  </div>
+
+  <div class="background-box">
+    <img
+      src=" https://thumbs.dreamstime.com/b/traveler-man-hiking-backpack-travel-lifestyle-concept-adventure-summer-vacations-outdoor-caucasus-mountains-range-landscape-92761920.jpg"
+      alt="travel image" style="width:1300px; height: 600px; object-fit: cover;">
+
+
+    <div class=text-over-image>
+
+      <h1>
+        Welcome To Home
+      </h1>
+      <h2>
+        Visit The World With Us
+      </h2>
+
+
+      <p>Welcome to Explore World Travels, your trusted partner for unforgettable journeys. From breathtaking mountains
+        to serene beaches, we bring you the best travel packages at affordable prices. Whether you are looking for a
+        relaxing family vacation, a luxury getaway, or an adventurous trip with friends, we make your dream destination
+        a reality. With top-class hotels, guided tours, and hassle-free booking, your perfect journey begins here</p>
+
+
+
+
+      <button class="book-btn">Book Place</button>
+
+    </div>
+
+  </div>
+  </div>
+
+
+  <section id="book">
+    <div class="book" style="color: black; font-size: 300%;margin-top:200px; font-weight: bold;">book</div>
+
+    <section class="book-section">
+
+
+      <!-- Left Image -->
+      <div class="book-image">
+        <img
+          src="https://www.treehugger.com/thmb/_P065P_yKYYaj4_Npbfe1soDt7s=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-527961035-8179ca5f9b214d92977a1e788332c473.jpg"
+          alt="Travel">
+      </div>
+
+      <!-- Right Form -->
+      <form class="booking-form">
+        <input type="text" placeholder="Where to">
+        <input type="number" placeholder="How many">
+        <input type="date">
+        <input type="date">
+        <textarea placeholder="Enter Your name & Details"></textarea>
+        <button type="submit">Book Now</button>
+
+
+      </form>
+      </div>
+    </section>
+    <section id="package">
+      <section class="package-section">
+        <div class="packageh" style="color: black; font-size: 300%;margin-top: 0; font-weight: bold;">package</div>
+        <div class="container">
+          <div class="card">
+            <img src="https://www.travelex.com.au/media/11153/uk-travel-guide-london.jpg" alt="UK">
+            <div class="card-body">
+              <h3>United Kingdom</h3>
+              <p>Discover the timeless charm of the United Kingdom from the iconic Big Ben and London Eye to the
+                </p>
+              <div class="stars">⭐⭐⭐⭐☆</div>
+              <p class="price">Price: $500</p>
+              <button class="btn">Book Now</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <img
+              src="https://www.shutterstock.com/image-photo/sydney-harbour-opera-house-cityscape-600nw-2495680553.jpg"
+              alt="Australia">
+            <div class="card-body">
+              <h3>Australia</h3>
+              <p>Explore the wonders of Australia from the Sydney Opera House and Great Barrier Reef to golden beaches
+              </p>
+              <div class="stars">⭐⭐⭐⭐☆</div>
+              <p class="price">Price: $500</p>
+              <button class="btn">Book Now</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <img
+              src="https://res.cloudinary.com/jerrick/image/upload/d_642250b563292b35f27461a7.png,f_jpg,fl_progressive,q_auto,w_1024/641ed5717faddc001d7a0aa3.jpg"
+              alt="pakistan">
+            <div class="card-body">
+              <h3>pakistan</h3>
+              <p>Discover the hidden gems of Pakistan from the mighty Karakoram peaks to the historic streets of
+                Lahore</p>
+              <div class="stars">⭐⭐⭐⭐☆</div>
+              <p class="price">Price: $500</p>
+              <button class="btn">Book Now</button>
+            </div>
+
+          </div>
+        </div>
+
+
+
+        <section id="package">
+          <section class="package-section">
+            <div class="packageh" style="color: black; font-size: 300%; font-weight: bold;">package</div>
+            <div class="container">
+              <div class="card">
+                <img
+                  src="https://media.istockphoto.com/id/1145422105/photo/eiffel-tower-aerial-view-paris.jpg?s=612x612&w=0&k=20&c=sFn6FwTJR0TpX3rP_W4VHrbkTB__6l5kr-lkkqdYrtE="
+                  alt="franch">
+                <div class="card-body">
+                  <h3>france</h3>
+                  <p>Fall in love with France from the romantic streets of Paris to the lavender fields of Provence
+                    </p>
+                  <div class="stars">⭐⭐⭐⭐☆</div>
+                  <p class="price">Price: $500</p>
+                  <button class="btn">Book Now</button>
+                </div>
+              </div>
+
+              <div class="card">
+                <img
+                  src="https://hips.hearstapps.com/hmg-prod/images/places-in-italy-lead-marco-bottigelli-65e6208eb4a69.jpg"
+                  alt="Italy">
+                <div class="card-body">
+                  <h3>Italy</h3>
+                  <p>Step into the timeless beauty of Italy from the romantic canals of Venice to the historic ruins of
+                    Rome and the stunning Amalfi Coast</p>
+                  <div class="stars">⭐⭐⭐⭐☆</div>
+                  <p class="price">Price: $500</p>
+                  <button class="btn">Book Now</button>
+                </div>
+              </div>
+              <div class="card">
+                <img
+                  src="https://plus.unsplash.com/premium_photo-1661962302792-4b05d3e08513?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8bmV3JTIwemVhbGFuZHxlbnwwfHwwfHx8MA%3D%3D"
+                  alt="new zeland">
+                <div class="card-body">
+                  <h3>newzeland</h3>
+                  <p>Experience the breathtaking beauty of New Zealand from snow-capped mountains and crystal-clear
+                    lakes to thrilling adventures and Maori culture</p>
+                  <div class="stars">⭐⭐⭐⭐☆</div>
+                  <p class="price">Price: $500</p>
+                  <button class="btn">Book Now</button>
+                </div>
+              </div>
+            </div>
+            </div>
+          </section>
+        </section>
+
+
+
+        <!-- <section id="service">
+          <section class="service">
+            <h2>service</h2>
+            <div class="container">
+              <div class="card">
+                <i class="fa-solid fa-hotel" style="color: orange;font-size: 150px;padding-top:15%;"></i>
+                <div class="card-body">
+                  <h3>United Kingdom</h3>
+                  <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ea pariatur, nulla aliquid facilis
+                    cupiditate doloremque, earum</p>
+                </div>
+              </div
+<!--  -->
+        <section id="service">
+          <section class="service">
+            <div class="service" style="color: black; font-size: 300%;margin-top:200px; font-weight: bold;">service
+            </div>
+            <div class="icon-container">
+
+              <div class="icon-card"><i class="fa-solid fa-hotel"
+                  style="color:orange;font-size: 300%; font-weight: bold;"></i>
+                <h2>Affortable hotel</h2>
+                <p>Stay comfy without breaking the bank clean rooms, central location, and friendly service at a price you will love</p>
+              </div>
+              <div class="icon-card"><i class="fa-solid fa-utensils" style="color:orange;font-size: 100px;"></i>
+                <h2>Food And Drink</h2>
+                <p>Delicious local food and refreshing drinks to make your journey even more enjoyable</p>
+              </div>
+              <div class="icon-card"><i class="fa-solid fa-shield" style="color:orange;font-size:300%;"></i>
+                <h2>Saftey Guid</h2>
+                <p>Your safety is our top priority travel with peace of mind</p>
+              </div>
+            </div>
+
+
+            <div class="iconheading " style="margin-top: 200px; font-weight: bold; color:black; font-size: 300%;">
+              Service</div>
+            <div class="icon-container">
+
+              <div class="icon-card"><i class="fa-solid fa-earth-asia" style="color:orange;font-size: 100px;"></i>
+                <h2>Around the World</h2>
+                <p>“Explore the beauty of the world one destination at a time</p>
+              </div>
+              <div class="icon-card"><i class="fa-solid fa-plane-departure" style="color:orange;font-size: 100px;"></i>
+                <h2>Fastest Travel</h2>
+                <p>Reach your dream destination faster, smarter, and hassle free</p>
+              </div>
+              <div class="icon-card"><i class="fa-solid fa-handshake" style="color:orange;font-size: 100px;"></i>
+                <h2>Adventures</h2>
+                <p>Adventure awaits discover thrills beyond the ordinary</p>
+              </div>
+            </div>
+            </div>
+            </div>
+            </div>
+            </div>
+            </div>
+            <section id="gallery">
+              <section class="gallery">
+                <div class="image-heading"> Gallery</div>
+                <div class="image-container">
+
+                  <img
+                    src="https://images.unsplash.com/photo-1551632811-561732d1e306?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8aGlraW5nfGVufDB8fDB8fHww"
+                    alt="image 1">
+                  <img
+                    src="https://images.pexels.com/photos/618833/pexels-photo-618833.jpeg?cs=srgb&dl=pexels-sagui-andrea-200115-618833.jpg&fm=jpg"
+                    alt="image 2">
+                  <img
+                    src=" https://thumbs.dreamstime.com/b/landscape-sunset-view-morain-lake-mountain-range-alberta-canada-44613434.jpg"
+                    alt="image 3">
+
+
+                </div>
+                </div>
+
+                <div class="image-container">
+
+                  <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjKWhMADmXVA1fZ0vtYqFUu4hsMtAgOTC0VHPheBnBy3Y_ytt6xkT3LGdXk3FLdhuQb9M&usqp=CAU"
+                    alt="image1">
+                  <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS94Dduz6CL3bi2K0WlneC6d7BKpNZCZCGZdYbs0CgaLJnHcZmtWuL6OxWkzvc40dXNXsI&usqp=CAU"
+                    alt="image2">
+
+                  <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjKWhMADmXVA1fZ0vtYqFUu4hsMtAgOTC0VHPheBnBy3Y_ytt6xkT3LGdXk3FLdhuQb9M&usqp=CAU"" alt="
+                    Image3">
+
+
+
+
+
+                </div>
+                </div>
+                <section id="about us">
+                  <section class="about us">
+
+                    <section class="about">
+                      <div class="about-image">
+                        <img
+                          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6VzHaaFw-ryL5PFEkaBQ_9oCbMAEMtix-zA&s"
+                          alt="About Us Image">
+                      </div>
+                      <div class="about-text">
+                        <h2>About Us</h2>
+                        <p>
+                          We are a travel company offering affordable packages,
+                          luxury hotels, and amazing experiences worldwide.
+                          Our mission is to make your journey memorable and stress-free.
+                        </p>
+                        <BUtton>READ MORE </BUtton>
+                      </div>
+                      </div>
+                      </div>
+
+                    </section>
+                  </section>
+
+                  <!-- <div class="about-travel">
+  <h1>Travel</h1>
+  <p>
+  Lorem ipsum dolor sit amet, consectetur adipisicing elit. Velit beatae suscipit cupiditate atque unde distinctio ea, harum voluptatem, vel error quidem quae quis, doloribus earum? Consectetur itaque vel repellat repudiandae?
+  </p>
+  
+<div class="travek-icon"><i class="" style="color:orange;font-size: 100px;"></i>
+</div>
+<div class="travek-icon"><i class="" style="color:orange;font-size: 100px;"></i>
+</div>
+<div class="travek-icon"><i class="" style="color:orange;font-size: 100px;"></i>
+</div>
+<div class="travek-icon"><i class="" style="color:orange;font-size: 100px;"></i>
+</div>
+
+
+
+
+
+
+
+
+</section> -->
+                  </div>
+                  <h1><span style="color:orange;">T</span>ravel</h1>
+                  <p>
+                    
+                  </p>
+
+                  <!-- Social Icons -->
+                  <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                  </div>
+
+                  <!-- Footer -->
+                  <footer>
+                    Designed By <a href="#">ARISHA SAGHEER AHMED</a><br>
+                    © Copyright SAGHEER AHMED. All rights Reserved
+                  </footer>
+
+
+
+
+</body>
+
+</html>
